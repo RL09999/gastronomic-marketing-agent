@@ -1,0 +1,47 @@
+{
+  "banned_phrases": [
+    {
+      "term": "slow down",
+      "reason": "节奏过于慵懒拖沓，不符合品牌利落有张力的表达"
+    },
+    {
+      "term": "no fuss",
+      "reason": "AI 高频套话，缺乏质感"
+    },
+    {
+      "term": "culinary journey",
+      "reason": "过于浮夸的翻译腔"
+    },
+    {
+      "term": "elevate",
+      "reason": "空洞营销词"
+    }
+  ],
+  "vague_or_typo_checks": [
+    {
+      "term": "flash",
+      "likely_intended": "fresh",
+      "reason": "疑似将 fresh（新鲜）误写为 flash"
+    },
+    {
+      "term": "location",
+      "likely_intended": "counter / spot / CBD or North Sydney",
+      "reason": "location 过于冰冷生硬，建议换成有店面温度的词或具体地名"
+    },
+    {
+      "term": "sentence",
+      "likely_intended": "sensations / seating",
+      "reason": "疑似拼写或语义误用，破坏画面感"
+    }
+  ],
+  "forbidden_punctuation": [
+    {
+      "term": "—",
+      "reason": "禁止使用破折号，保持真人打字呼吸感"
+    },
+    {
+      "term": "--",
+      "reason": "禁止使用双连字符代替破折号"
+    }
+  ]
+}
